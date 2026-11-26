@@ -1,0 +1,19 @@
+# Bases individuais, arquivos de coleta e capturas
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.zip
+*.png
+*.jpg
+*.jpeg
+dados_restritos/
+evidencias/
+
+# Configuração e artefatos locais
+.env*
+.vercel/
+node_modules/
+__pycache__/
+*.pyc
+tmp/

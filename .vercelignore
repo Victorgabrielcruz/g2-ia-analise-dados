@@ -1,0 +1,4 @@
+data/respostas.csv
+lib/
+verify.mjs
+build-public-aggregates.mjs
